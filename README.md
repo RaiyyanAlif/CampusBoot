@@ -1,12 +1,10 @@
 # 🧩 CampusBoot
 
-> A tiny, from-scratch clone of Spring Boot's core ideas — built with nothing but **Java Reflection** and **custom annotations**.
 
 CampusBoot shows that `@Component`, `@Value`, and `@GetMapping` aren't magic — they're just annotations that a framework reads at runtime using `java.lang.reflect`. This project implements four custom annotations and a small engine (an IoC container, a value injector, a validator, and a router) that together mimic what Spring Boot does under the hood.
 
-**Author:** Raiyyan Alid
+**Author:** Raiyyan Alif
 **Student ID:** IT24010
-**Course assignment:** *Build "CampusBoot" with Custom Annotations* — Java Reflection & Custom Annotations
 **Language:** Java 11+ (no external libraries)
 
 🔗 [**Click here to view the repository**](https://github.com/RaiyyanAlif/CampusBoot) <!-- TODO: replace with your real repo link -->
@@ -420,7 +418,7 @@ javac *.java
 java Main
 ```
 
-📎 [**Click here to download the full project (.zip)**](https://github.com/your-username/campusboot/releases/latest) <!-- TODO: replace with your real release/zip link -->
+📎 [**Click here to download the full project (.zip)**](https://github.com/RaiyyanAlif/campusboot/releases/latest) <!-- TODO: replace with your real release/zip link -->
 
 ## 🧪 Sample Output
 
@@ -439,18 +437,6 @@ VIOLATION: semester - Value out of range (actual: 15)
 [Router] /unknown -> 404 Not Found: /unknown
 ```
 
-## 📸 Screenshot
-
-> Replace the image below with your own terminal screenshot after running `java Main` locally.
-
-![CampusBoot terminal output](./screenshot.png)
-
-<!--
-  How to add your real screenshot:
-  1. Run `java Main` in your terminal and capture the output.
-  2. Save the image as `screenshot.png` in this same folder.
-  3. It will automatically render above.
--->
 
 ## 🤔 Reflection Q&A
 
@@ -479,11 +465,11 @@ It's powerful because it lets reflective code bypass Java's access checks and re
 
 ## 👤 Author
 
-**Raiyyan Alid**
+**Raiyyan Alif**
 Student ID: `IT24010`
 Third-Year Computer Science Student
 
-🔗 [**Click here to view more of my projects**](https://github.com/your-username) <!-- TODO: replace with your real GitHub profile link -->
+🔗 [**Click here to view more of my projects**](https://github.com/RaiyyanAlif) <!-- TODO: replace with your real GitHub profile link -->
 
 ---
 
